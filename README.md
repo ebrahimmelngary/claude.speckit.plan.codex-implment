@@ -39,6 +39,9 @@ a filled-in constitution.
 
 ## The workflow
 
+For the two-agent setup this config was built around — Claude writes the spec, plan and tasks;
+Codex implements them — see [docs/Spec-Kit-Claude-Codex-Workflow.md](docs/Spec-Kit-Claude-Codex-Workflow.md).
+
 ```
 /speckit-constitution   →  define your project's rules (do this once, first)
 /speckit-specify        →  write the feature spec
